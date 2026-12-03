@@ -324,7 +324,29 @@ window.PROJECTS = [
     year: "2026",
     lat: -1.60, lng: 103.60, approx: true,
     cover: "",
-    photos: [],
+    photos: [
+      {
+        src: "assets/img/jambi_1.png",
+        caption: {
+          id: "Korelasi antara tingkat kekeringan berdasarkan berbagai skala waktu SPI dan kepadatan titik panas di Provinsi Jambi.",
+          en: "Correlation between drought severity across different SPI timescales and hotspot density in Jambi Province."
+        }
+      },
+      {
+        src: "assets/img/jambi_2.png",
+        caption: {
+          id: "Hubungan antara kelas SPI-3 dan kepadatan titik panas per satuan luas di Provinsi Jambi.",
+          en: "Relationship between SPI-3 classes and hotspot density per unit area in Jambi Province."
+        }
+      },
+      {
+        src: "assets/img/jambi_3.png",
+        caption: {
+          id: "Hubungan antara kelas SPI-12 dan kepadatan titik panas per satuan luas di Provinsi Jambi.",
+          en: "Relationship between SPI-12 classes and hotspot density per unit area in Jambi Province."
+        }
+      }
+    ],
     tools: ["Python", "Google Colab"],
     links: [{ label: { id: "Repositori GitHub", en: "GitHub Repository" }, url: "https://github.com/jariyan-arifudin/Analisis-SPI-Hotspot-Jambi" }],
     id: {
