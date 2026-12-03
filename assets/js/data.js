@@ -440,7 +440,29 @@ window.PROJECTS = [
     year: "2026",
     lat: -7.76, lng: 110.00, approx: true,
     cover: "",
-    photos: [],
+    photos: [
+  {
+    src: "assets/img/nguwik_1_11zon.jpg",
+    caption: {
+      id: "Tim survei saat melakukan penelusuran di dalam Gua Nguwik.",
+      en: "Survey team conducting cave exploration inside Nguwik Cave."
+    }
+  },
+  {
+    src: "assets/img/nguwik_2_11zon.jpg",
+    caption: {
+      id: "Pengukuran kedalaman air dari permukaan air hingga lantai gua.",
+      en: "Measurement of water depth from the water surface to the cave floor."
+    }
+  },
+  {
+    src: "assets/img/nguwik_3_11zon.jpg",
+    caption: {
+      id: "Pengukuran kecepatan aliran air di sepanjang lantai gua.",
+      en: "Measurement of water flow velocity along the cave floor."
+    }
+  }
+],
     tools: ["Meteran (Tape Measure)", "Microsoft Excel", "Peta Gua Sebelumnya"],
     links: [{ label: { id: "Lihat di LinkedIn", en: "View on LinkedIn" }, url: "https://lnkd.in/p/gqzAM6xf" }],
     id: {
