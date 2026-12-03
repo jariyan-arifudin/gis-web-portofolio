@@ -90,14 +90,16 @@ window.UI = {
     cellRole: "Peran",
     figLoc: "Gbr. 1 · Lokasi proyek, {place}{approx}.",
     approxSuffix: " (perkiraan)",
-    figLayout: "Gbr. 2 · Layout peta.",
-    layoutPh: "Layout peta belum ditambahkan\n(isi path gambar pada field cover di assets/js/data.js)",
     secProblem: "Latar Belakang",
     secData: "Sumber Data",
     secMethod: "Metodologi",
     secResult: "Hasil & Keluaran",
     secPhotos: "Dokumentasi Lapangan",
-    photoPh: "Foto lapangan belum ditambahkan\n(isi daftar gambar pada field photos di assets/js/data.js)"
+    docSlots: [
+      { label: "Layout peta (jika ada)\n(isi di field photos)", caption: "Keterangan: layout peta proyek." },
+      { label: "Foto lapangan 1\n(isi di field photos)", caption: "Keterangan: dokumentasi kegiatan lapangan." },
+      { label: "Foto lapangan 2\n(isi di field photos)", caption: "Keterangan: dokumentasi kondisi lokasi." }
+    ]
   },
   en: {
     pageTitle: "Jariyan Arifudin | GIS, Remote Sensing & UAV Mapping Portfolio",
@@ -186,14 +188,16 @@ window.UI = {
     cellRole: "Role",
     figLoc: "Fig. 1 · Project site, {place}{approx}.",
     approxSuffix: " (approximate)",
-    figLayout: "Fig. 2 · Map layout.",
-    layoutPh: "Map layout not added yet\n(add image path to the cover field in assets/js/data.js)",
     secProblem: "Background",
     secData: "Data Sources",
     secMethod: "Methodology",
     secResult: "Key Results",
     secPhotos: "Field Documentation",
-    photoPh: "Field photo not added yet\n(add image items to the photos field in assets/js/data.js)"
+    docSlots: [
+      { label: "Map layout (optional)\n(add in photos field)", caption: "Caption: project map layout." },
+      { label: "Field photo 1\n(add in photos field)", caption: "Caption: field survey activity." },
+      { label: "Field photo 2\n(add in photos field)", caption: "Caption: site condition documentation." }
+    ]
   }
 };
 
