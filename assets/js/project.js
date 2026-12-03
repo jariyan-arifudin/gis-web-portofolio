@@ -64,18 +64,25 @@
       );
     }
 
-    var photosHtml = (p.photos && p.photos.length)
-      ? '<div class="photos">' + p.photos.map(function (ph) {
-          return '<figure class="photo"><img src="' + esc(ph.src) + '" alt="' + esc(ph.caption || loc.title) + '" loading="lazy">' +
-            (ph.caption ? "<figcaption>" + esc(ph.caption) + "</figcaption>" : "") + "</figure>";
-        }).join("") + "</div>"
-      : '<div class="photos">' + [1, 2].map(function () {
-          return '<figure class="photo empty"><div class="ph">' + esc(d.photoPh).replace(/\n/g, "<br>") + "</div></figure>";
-        }).join("") + "</div>";
-
-    var layoutHtml = p.cover
-      ? '<figure class="fig"><div class="frame"><img src="' + esc(p.cover) + '" alt="Layout ' + esc(loc.title) + '"></div><figcaption>' + esc(d.figLayout) + "</figcaption></figure>"
-      : '<figure class="fig"><div class="frame empty"><div class="ph">' + esc(d.layoutPh).replace(/\n/g, "<br>") + "</div></div><figcaption>" + esc(d.figLayout) + "</figcaption></figure>";
+    var docItems = [];
+    if (p.cover) docItems.push({ src: p.cover, caption: d.docSlots[0].caption });
+    if (p.photos && p.photos.length) {
+      p.photos.forEach(function (ph) { docItems.push(ph); });
+    }
+    var photosHtml = '<div class="photos">';
+    var totalSlots = Math.max(3, docItems.length);
+    for (var sIdx = 0; sIdx < totalSlots; sIdx++) {
+      var item = docItems[sIdx];
+      var slotMeta = d.docSlots[sIdx] || d.docSlots[2];
+      if (item && item.src) {
+        photosHtml += '<figure class="photo"><img src="' + esc(item.src) + '" alt="' + esc(item.caption || loc.title) + '" loading="lazy">' +
+          "<figcaption>" + esc(item.caption || slotMeta.caption) + "</figcaption></figure>";
+      } else {
+        photosHtml += '<figure class="photo empty"><div class="ph">' + esc(slotMeta.label).replace(/\n/g, "<br>") + "</div>" +
+          "<figcaption>" + esc(slotMeta.caption) + "</figcaption></figure>";
+      }
+    }
+    photosHtml += "</div>";
 
     var linksHtml = (p.links || []).map(function (l) {
       return '<a class="btn" href="' + esc(l.url) + '" target="_blank" rel="noopener noreferrer">' + esc(l.label[S.state.lang]) + " &nearr;</a>";
@@ -112,7 +119,6 @@
         "</div>" +
         "<figcaption>" + esc(figLocText) + "</figcaption>" +
       "</figure>" +
-      layoutHtml +
       '<div class="entries">' +
         entry(1, d.secProblem, loc.problem) +
         entry(2, d.secData, loc.data, tableHtml(loc.table)) +
