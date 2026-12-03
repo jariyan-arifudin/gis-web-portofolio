@@ -64,6 +64,12 @@
       );
     }
 
+    function capText(cap, fallback) {
+      if (!cap) return fallback;
+      if (typeof cap === "string") return cap;
+      return cap[S.state.lang] || cap.id || cap.en || fallback;
+    }
+
     var docItems = [];
     if (p.cover) docItems.push({ src: p.cover, caption: d.docSlots[0].caption });
     if (p.photos && p.photos.length) {
@@ -75,8 +81,9 @@
       var item = docItems[sIdx];
       var slotMeta = d.docSlots[sIdx] || d.docSlots[2];
       if (item && item.src) {
-        photosHtml += '<figure class="photo"><img src="' + esc(item.src) + '" alt="' + esc(item.caption || loc.title) + '" loading="lazy">' +
-          "<figcaption>" + esc(item.caption || slotMeta.caption) + "</figcaption></figure>";
+        var cTxt = capText(item.caption, slotMeta.caption);
+        photosHtml += '<figure class="photo"><img src="' + esc(item.src) + '" alt="' + esc(cTxt || loc.title) + '" loading="lazy">' +
+          "<figcaption>" + esc(cTxt) + "</figcaption></figure>";
       } else {
         photosHtml += '<figure class="photo empty"><div class="ph">' + esc(slotMeta.label).replace(/\n/g, "<br>") + "</div>" +
           "<figcaption>" + esc(slotMeta.caption) + "</figcaption></figure>";
@@ -85,7 +92,7 @@
     photosHtml += "</div>";
 
     var linksHtml = (p.links || []).map(function (l) {
-      return '<a class="btn" href="' + esc(l.url) + '" target="_blank" rel="noopener noreferrer">' + esc(l.label[S.state.lang]) + " &nearr;</a>";
+      return '<a class="btn" href="' + esc(l.url) + '" target="_blank" rel="noopener noreferrer">' + esc(l.label[S.state.lang]) + " ↗</a>";
     }).join("");
 
     var figLocText = d.figLoc
@@ -128,8 +135,8 @@
       "</div>" +
       (linksHtml ? '<div class="reslinks">' + linksHtml + "</div>" : "") +
       '<nav class="pager" aria-label="Other projects">' +
-        (prev ? '<a href="project.html?p=' + encodeURIComponent(prev.slug) + '"><small>&larr; ' + pad(idx) + "</small>" + esc(S.pLoc(prev).title) + "</a>" : "<span></span>") +
-        (next ? '<a class="nx" href="project.html?p=' + encodeURIComponent(next.slug) + '"><small>' + pad(idx + 2) + " &rarr;</small>" + esc(S.pLoc(next).title) + "</a>" : "<span></span>") +
+        (prev ? '<a href="project.html?p=' + encodeURIComponent(prev.slug) + '"><small>← ' + pad(idx) + "</small>" + esc(S.pLoc(prev).title) + "</a>" : "<span></span>") +
+        (next ? '<a class="nx" href="project.html?p=' + encodeURIComponent(next.slug) + '"><small>' + pad(idx + 2) + " →</small>" + esc(S.pLoc(next).title) + "</a>" : "<span></span>") +
       "</nav>";
 
     var bar = document.getElementById("mini-basemap-bar");
