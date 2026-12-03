@@ -266,7 +266,29 @@ window.PROJECTS = [
     year: "2025",
     lat: -6.70, lng: 111.36, approx: true,
     cover: "",
-    photos: [],
+    photos: [
+      {
+        src: "assets/img/rembang_1_11zon.png",
+        caption: {
+          id: "Hasil orthomosaic kawasan Mangrove Pasar Banggi, Rembang.",
+          en: "Orthomosaic of the Pasar Banggi Mangrove Area, Rembang."
+        }
+      },
+      {
+        src: "assets/img/rembang_2_11zon.jpg",
+        caption: {
+          id: "Pelaksanaan akuisisi data menggunakan UAV di kawasan Mangrove Pasar Banggi, Rembang.",
+          en: "UAV-based data acquisition in the Pasar Banggi Mangrove Area, Rembang."
+        }
+      },
+      {
+        src: "assets/img/rembang_3_11zon.jpg",
+        caption: {
+          id: "Detail vegetasi mangrove dari perspektif udara (aerial view).",
+          en: "Detailed aerial view of mangrove vegetation."
+        }
+      }
+    ],
     tools: ["DJI Mini 3 Pro", "Agisoft Metashape"],
     links: [{ label: { id: "Lihat di LinkedIn", en: "View on LinkedIn" }, url: "https://lnkd.in/p/gX9cBqgS" }],
     id: {
