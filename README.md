@@ -6,15 +6,15 @@ Website statis modular (HTML, CSS, dan JS terpisah, tanpa build step). Mendukung
 
 ```text
 portfolio-gis-jariyan/
-├── index.html             Halaman beranda (hero, proyek + peta, tentang & kontak)
+├── index.html             Halaman beranda (hero, proyek + peta, tentang, kontak)
 ├── project.html           Halaman studi kasus proyek (?p=slug)
 ├── README.md              Panduan penggunaan & deploy
 └── assets/
     ├── cv.pdf             File CV siap unduh
     ├── img/
-    │   └── profile.jpg    Foto profil (taruh layout peta & foto lapangan di folder ini)
+    │   └── profile.jpg    Foto profil (taruh dokumentasi lapangan & layout peta di folder ini)
     ├── css/
-    │   └── style.css      Seluruh styling (termasuk mode gelap/terang & kartu profile.exe)
+    │   └── style.css      Seluruh styling (termasuk mode gelap/terang)
     └── js/
         ├── data.js        Data bilingual (ID/EN) profil, pengalaman, & 10 proyek
         ├── common.js      Helper peta MapTiler, switch bahasa, tema, & koordinat
@@ -32,14 +32,17 @@ python3 -m http.server 8000
 
 Buka `http://localhost:8000` di browser.
 
-## Menambah Layout Peta & Foto Lapangan
+## Menambah Dokumentasi Lapangan (3 Slot + Caption)
+
+Setiap proyek memiliki 3 slot di bagian **Dokumentasi Lapangan** (1 untuk layout peta jika ada, dan 2 untuk foto lapangan) lengkap dengan `caption`:
 
 1. Simpan gambar di `assets/img/` (disarankan lebar ±1600 px, ukuran <500 KB).
-2. Buka `assets/js/data.js`, lalu isi field `cover` dan `photos` pada proyek terkait:
+2. Buka `assets/js/data.js`, lalu isi field `photos` pada proyek terkait:
    ```js
-   cover: "assets/img/tirta-pulejajar-layout.jpg",
    photos: [
-     { src: "assets/img/tirta-1.jpg", caption: "Pengambilan data UAV di Jepitu" }
+     { src: "assets/img/tirta-layout.jpg", caption: "Layout peta topografi sistem irigasi Tirta Pulejajar." },
+     { src: "assets/img/tirta-1.jpg", caption: "Persiapan penerbangan UAV di Jepitu, Gunungkidul." },
+     { src: "assets/img/tirta-2.jpg", caption: "Kondisi medan dan jalur survei lapangan." }
    ],
    ```
 
