@@ -209,10 +209,10 @@ window.PROJECTS = [
     lat: -8.17, lng: 110.70, approx: true,
     cover: "",
     photos: [
-  { src: "assets/img/jepitu_1_11zon.png", caption: "Visualisasi orthomosaic dan DEM pada kawasan Sistem Irigasi Tirta Pulejajar." },
-  { src: "assets/img/jepitu_2_11zon.jpg", caption: "Pelaksanaan akuisisi data menggunakan UAV di Jepitu, Gunungkidul." },
-  { src: "assets/img/jepitu_3_11zon.jpg", caption: "Penyerahan peta elevasi kepada Komunitas KOMBI." }
-],
+      { src: "assets/img/jepitu_1_11zon.png", caption: "Visualisasi orthomosaic dan DEM pada kawasan Sistem Irigasi Tirta Pulejajar." },
+      { src: "assets/img/jepitu_2_11zon.jpg", caption: "Pelaksanaan akuisisi data menggunakan UAV di Jepitu, Gunungkidul." },
+      { src: "assets/img/jepitu_3_11zon.jpg", caption: "Penyerahan peta elevasi kepada Komunitas KOMBI." }
+    ],
     tools: ["DJI Mini 3 Pro", "Agisoft Metashape", "ArcGIS Pro"],
     links: [{ label: { id: "Lihat di LinkedIn", en: "View on LinkedIn" }, url: "https://lnkd.in/p/g9Sbcd7w" }],
     id: {
