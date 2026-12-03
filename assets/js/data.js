@@ -393,15 +393,15 @@ window.PROJECTS = [
   {
     src: "assets/img/cerme_2_11zon.jpg",
     caption: {
-      id: "Gerbang masuk kawasan Gua Cerme.",
-      en: "Entrance gate to the Cerme Cave area."
+      id: "Gerbang masuk kawasan Gua Cerme (Google Maps).",
+      en: "Entrance gate to the Cerme Cave area (Google Maps)."
     }
   },
   {
     src: "assets/img/cerme_3_11zon.jpg",
     caption: {
-      id: "Kondisi lorong di dalam Gua Cerme.",
-      en: "Interior passage of Cerme Cave."
+      id: "Kondisi lorong di dalam Gua Cerme (Google Maps).",
+      en: "Interior passage of Cerme Cave (Google Maps)."
     }
   }
 ],
