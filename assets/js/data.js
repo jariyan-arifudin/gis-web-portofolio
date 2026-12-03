@@ -382,7 +382,29 @@ window.PROJECTS = [
     year: "2024",
     lat: -7.98, lng: 110.43, approx: true,
     cover: "",
-    photos: [],
+    photos: [
+  {
+    src: "assets/img/cerme_1_11zon.png",
+    caption: {
+      id: "Peta Gua Cerme dalam tampilan denah (plan view).",
+      en: "Plan-view map of Cerme Cave."
+    }
+  },
+  {
+    src: "assets/img/cerme_2_11zon.jpg",
+    caption: {
+      id: "Gerbang masuk kawasan Gua Cerme.",
+      en: "Entrance gate to the Cerme Cave area."
+    }
+  },
+  {
+    src: "assets/img/cerme_3_11zon.jpg",
+    caption: {
+      id: "Kondisi lorong di dalam Gua Cerme.",
+      en: "Interior passage of Cerme Cave."
+    }
+  }
+],
     tools: ["Microsoft Excel", "Survex (Aven)", "ArcGIS Pro"],
     links: [{ label: { id: "Lihat di LinkedIn", en: "View on LinkedIn" }, url: "https://lnkd.in/p/gBknKmbq" }],
     id: {
