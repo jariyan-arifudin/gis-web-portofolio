@@ -498,7 +498,29 @@ window.PROJECTS = [
     year: "2026",
     lat: -8.00, lng: 110.65, approx: true,
     cover: "",
-    photos: [],
+    photos: [
+  {
+    src: "assets/img/seropan_1_11zon.jpg",
+    caption: {
+      id: "Tim survei sebelum melaksanakan pemetaan 3D Gua Seropan menggunakan teknologi SLAM LiDAR.",
+      en: "Survey team preparing for 3D cave mapping of Seropan Cave using SLAM LiDAR technology."
+    }
+  },
+  {
+    src: "assets/img/seropan_2_11zon.jpg",
+    caption: {
+      id: "Proses pemetaan 3D saat memasuki mulut Gua Seropan.",
+      en: "3D mapping process near the entrance of Seropan Cave."
+    }
+  },
+  {
+    src: "assets/img/seropan_3_11zon.jpg",
+    caption: {
+      id: "Tahap akhir pemetaan di area instalasi bendungan bawah air Gua Seropan.",
+      en: "Final stage of mapping at the underwater dam installation area inside Seropan Cave."
+    }
+  }
+],
     tools: ["SLAM LiDAR (TERSUS MVP S1)", "MVPStudio Desktop"],
     links: [
       { label: { id: "Postingan LinkedIn 1", en: "LinkedIn Post 1" }, url: "https://lnkd.in/p/g2d7hHAD" },
@@ -537,7 +559,29 @@ window.PROJECTS = [
     year: "2025",
     lat: 0.545, lng: 123.07, approx: true,
     cover: "",
-    photos: [],
+    photos: [
+  {
+    src: "assets/img/padebuolo_1_11zon.jpg",
+    caption: {
+      id: "Peta elevasi sebagai dasar identifikasi kerentanan banjir di Kelurahan Padebuolo, Kota Gorontalo.",
+      en: "Elevation map supporting flood vulnerability assessment in Padebuolo Subdistrict, Gorontalo City."
+    }
+  },
+  {
+    src: "assets/img/padebuolo_2_11zon.jpg",
+    caption: {
+      id: "Pengukuran elevasi di kawasan Kelurahan Padebuolo, Kota Gorontalo.",
+      en: "Elevation measurements in Padebuolo Subdistrict, Gorontalo City."
+    }
+  },
+  {
+    src: "assets/img/padebuolo_3_11zon.jpg",
+    caption: {
+      id: "Pemasangan papan penanda titik kumpul bersama tim di lokasi dengan elevasi tertinggi di Kelurahan Padebuolo.",
+      en: "Installation of an assembly point sign with the team at the highest-elevation location in Padebuolo Subdistrict."
+    }
+  }
+],
     tools: ["GNSS Geodetik (NTRIP)", "Microsoft Excel", "ArcGIS Pro"],
     links: [],
     id: {
@@ -573,7 +617,29 @@ window.PROJECTS = [
     year: "2025",
     lat: -8.17, lng: 111.05, approx: true,
     cover: "",
-    photos: [],
+    photos: [
+  {
+    src: "assets/img/jatirambat_1_11zon.jpg",
+    caption: {
+      id: "Tim survei sebelum melaksanakan instalasi sistem perpipaan di Gua Jati Rambat, Pacitan.",
+      en: "Survey team preparing for the installation of a piping system in Jati Rambat Cave, Pacitan."
+    }
+  },
+  {
+    src: "assets/img/jatirambat_2_11zon.jpg",
+    caption: {
+      id: "Proses penurunan pompa submersible melalui lubang vertikal di Gua Jati Rambat.",
+      en: "Lowering a submersible pump through a vertical shaft in Jati Rambat Cave."
+    }
+  },
+  {
+    src: "assets/img/jatirambat_3_11zon.jpg",
+    caption: {
+      id: "Pengambilan data parameter kualitas air meliputi pH, TDS, EC, salinitas, dan suhu.",
+      en: "Water quality data collection, including pH, TDS, EC, salinity, and temperature measurements."
+    }
+  }
+],
     tools: ["Alat Uji Kualitas Air (TDS, EC, pH, Salinitas, Suhu)", "Microsoft Excel", "Meteran"],
     links: [{ label: { id: "Lihat di LinkedIn", en: "View on LinkedIn" }, url: "https://lnkd.in/p/gywqqyTJ" }],
     id: {
@@ -609,7 +675,29 @@ window.PROJECTS = [
     year: "2026",
     lat: -7.70, lng: 109.45, approx: true,
     cover: "",
-    photos: [],
+    photos: [
+  {
+    src: "assets/img/kebumen_1_11zon.jpg",
+    caption: {
+      id: "Partisipasi dalam Ekspedisi GEGAMA di kawasan Karst Gombong Selatan, Kabupaten Kebumen.",
+      en: "Participation in the GEGAMA Expedition in the South Gombong Karst Area, Kebumen Regency."
+    }
+  },
+  {
+    src: "assets/img/kebumen_2_11zon.jpg",
+    caption: {
+      id: "Pemandangan kawasan pesisir dari salah satu titik pengamatan di perbukitan sekitar Pantai Karangbolong.",
+      en: "Coastal landscape viewed from an observation point in the hills near Karangbolong Beach."
+    }
+  },
+  {
+    src: "assets/img/kebumen_3_11zon.jpg",
+    caption: {
+      id: "Tim ekspedisi saat melakukan penelusuran di Gua Barat, salah satu titik pengamatan dalam ekspedisi.",
+      en: "Expedition team conducting cave exploration in Gua Barat, one of the expedition's observation sites."
+    }
+  }
+],
     tools: ["ArcGIS StoryMaps", "Checklist Lapangan"],
     links: [
       { label: { id: "Buka ArcGIS StoryMap", en: "Open ArcGIS StoryMap" }, url: "https://arcg.is/1iXmnm4" },
