@@ -561,7 +561,7 @@ window.PROJECTS = [
     cover: "",
     photos: [
   {
-    src: "assets/img/padebuolo_1_11zon.jpg",
+    src: "assets/img/padebuolo_1_11zon.png",
     caption: {
       id: "Peta elevasi sebagai dasar identifikasi kerentanan banjir di Kelurahan Padebuolo, Kota Gorontalo.",
       en: "Elevation map supporting flood vulnerability assessment in Padebuolo Subdistrict, Gorontalo City."
