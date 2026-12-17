@@ -18,8 +18,8 @@
   <div class="wrap">
     <a class="brand" href="#top">Jariyan Arifudin</a>
     <p class="hdr-tag">
-      <span class="hdr-role" data-i18n="hdr.role">GIS · Remote Sensing · UAV Photogrammetry</span>
-      <span class="hdr-open" data-i18n="hdr.open">Open to work</span>
+      <span class="hdr-role" id="hdr-role">GIS · Penginderaan Jauh · Pemetaan UAV</span>
+      <span class="hdr-open" id="hdr-open">Terbuka untuk peluang kerja</span>
     </p>
     <div class="top-right">
       <nav class="nav" aria-label="Navigasi utama">
@@ -94,8 +94,8 @@
         <div class="about-head">
           <img class="about-photo" src="assets/img/profile.jpg" alt="Jariyan Arifudin">
           <div class="about-id">
-            <p class="about-role" id="about-role">GIS &middot; Penginderaan Jauh &middot; Pemetaan UAV</p>
-            <p class="about-status" id="about-status">Lulusan Geografi Lingkungan UGM (2026) &middot; Terbuka untuk peluang kerja</p>
+            <p class="about-role" id="about-role" hidden>GIS &middot; Penginderaan Jauh &middot; Pemetaan UAV</p>
+            <p class="about-status" id="about-status">Lulusan Geografi Lingkungan UGM (2026)</p>
             <p class="about-loc" id="about-loc">Sleman, Yogyakarta, Indonesia</p>
           </div>
         </div>
@@ -135,5 +135,22 @@
 <script src="assets/js/data.js"></script>
 <script src="assets/js/common.js"></script>
 <script src="assets/js/main.js"></script>
+<script>
+  /* Teks tag di header (GIS · ... / Terbuka untuk peluang kerja) mengikuti tombol bahasa. */
+  (function () {
+    var en = document.getElementById("lang-en");
+    var role = document.getElementById("hdr-role"), open = document.getElementById("hdr-open");
+    if (!en || !role || !open) return;
+    function apply() {
+      var l = en.getAttribute("aria-pressed") === "true" ? "en" : "id";
+      var u = window.UI && window.UI[l];
+      if (!u) return;
+      role.textContent = u.hdrRole;
+      open.textContent = u.hdrOpen;
+    }
+    new MutationObserver(apply).observe(en, { attributes: true, attributeFilter: ["aria-pressed", "class"] });
+    apply();
+  })();
+</script>
 </body>
 </html>
