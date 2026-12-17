@@ -37,8 +37,10 @@ window.UI = {
     projPrefix: "Proyek",
     openPopup: "Lihat Detail →",
     hemiN: "LU", hemiS: "LS", hemiE: "BT", hemiW: "BB",
+    hdrRole: "GIS · Penginderaan Jauh · Pemetaan UAV",
+    hdrOpen: "Terbuka untuk peluang kerja",
     aboutRole: "GIS · Penginderaan Jauh · Pemetaan UAV",
-    aboutStatus: "Lulusan Geografi Lingkungan UGM (2026) · Terbuka untuk peluang kerja",
+    aboutStatus: "Lulusan Geografi Lingkungan UGM (2026)",
     aboutLoc: "Sleman, Yogyakarta, Indonesia",
     aboutBio: "Lulusan S1 Geografi Lingkungan Universitas Gadjah Mada dengan fokus pada analisis GIS, penginderaan jauh, dan fotogrametri UAV untuk proyek instansi pemerintah (KLH/BPLH, Kementerian Pertanian) maupun swasta. Berpengalaman penuh mulai dari survei lapangan GNSS, drone UAV, dan pemetaan gua karst hingga kontrol kualitas data spasial, pemodelan permukaan LiDAR, serta otomasi analisis menggunakan ArcGIS Pro, QGIS, Python, dan Google Earth Engine. Terbuka untuk peluang kerja penuh waktu dan kolaborasi proyek.",
     stats: [
@@ -135,8 +137,10 @@ window.UI = {
     projPrefix: "Project",
     openPopup: "View Case Study →",
     hemiN: "N", hemiS: "S", hemiE: "E", hemiW: "W",
+    hdrRole: "GIS · Remote Sensing · UAV Photogrammetry",
+    hdrOpen: "Open to work",
     aboutRole: "GIS · Remote Sensing · UAV Photogrammetry",
-    aboutStatus: "Environmental Geography Graduate, UGM (2026) · Open to work",
+    aboutStatus: "Environmental Geography Graduate, UGM (2026)",
     aboutLoc: "Sleman, Yogyakarta, Indonesia",
     aboutBio: "Environmental Geography graduate from Universitas Gadjah Mada specializing in GIS analysis, remote sensing, and UAV photogrammetry across government (Ministry of Environment and Forestry, Ministry of Agriculture) and private-sector mapping projects. Experienced across the end-to-end geospatial workflow—from GNSS, UAV, and karst cave fieldwork to spatial QC, LiDAR surface modeling, and automated analysis in ArcGIS Pro, QGIS, Python, and Google Earth Engine. Open to full-time roles and collaborations.",
     stats: [
